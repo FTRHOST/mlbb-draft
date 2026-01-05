@@ -1,0 +1,7 @@
+{
+  "name": "MLBB Pro Draft Overlay",
+  "description": "A high-fidelity Mobile Legends: Bang Bang (MLBB) tournament draft pick layout inspired by M-series world championships, featuring dynamic pick/ban tracking and AI-powered draft analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
